@@ -1,4 +1,4 @@
-// spread operator = ... allows an iterable(boleh diulang) such as as an arrray
+// spread operator = ... allows an iterable(boleh diulang) such as an arrray
 //                   or string to be expended into seperate elements
 //                   (unpacks the elements)
 
